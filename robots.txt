@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /search
+Disallow: /saved
+Sitemap: https://kitvyn.pages.dev/sitemap.xml
