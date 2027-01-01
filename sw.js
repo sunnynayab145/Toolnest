@@ -1,6 +1,6 @@
 // Cache only the versioned, public app files. Never persist a navigation,
 // private response, search URL, session, form, editor call or uploaded media.
-const app={"build":"13c9a372-1c58-44a3-9f0a-921c7562b1f4","files":["/assets/client-BQRUZOWM.css","/assets/client-T5LHCPFT.js","/assets/chunks/chunk-H2OIG4A3.js","/assets/chunks/chunk-XQCKKP57.js","/assets/chunks/chunk-NM6J3ND7.js","/assets/chunks/chunk-SC73H2H5.js","/favicon.svg"],"css":"/assets/client-BQRUZOWM.css","js":"/assets/client-T5LHCPFT.js"};
+const app={"build":"kv-jan01-9787d56c1d18","files":["/assets/client-BQRUZOWM.css","/assets/client-9787d56c1d18.js","/assets/chunks/chunk-H2OIG4A3.js","/assets/chunks/chunk-XQCKKP57.js","/assets/chunks/chunk-NM6J3ND7.js","/assets/chunks/chunk-SC73H2H5.js","/favicon.svg"],"css":"/assets/client-BQRUZOWM.css","js":"/assets/client-9787d56c1d18.js"};
 const prefix='tn-static-v1-';
 const key=prefix+app.build;
 self.addEventListener('install',e=>e.waitUntil((async()=>{
