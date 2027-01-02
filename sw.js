@@ -1,6 +1,6 @@
 // Cache only the versioned, public app files. Never persist a navigation,
 // private response, search URL, session, form, editor call or uploaded media.
-const app={"build":"kv-jan02-f8d1ee4fa518","files":["/assets/client-BQRUZOWM.css","/assets/client-f8d1ee4fa518.js","/assets/chunks/chunk-H2OIG4A3.js","/assets/chunks/chunk-XQCKKP57.js","/assets/chunks/chunk-NM6J3ND7.js","/assets/chunks/chunk-SC73H2H5.js","/assets/chunks/tools-f8d1ee4fa518.js","/favicon.svg"],"css":"/assets/client-BQRUZOWM.css","js":"/assets/client-f8d1ee4fa518.js"};
+const app={"build":"kv-9364ff5dabae","files":["/assets/client-BQRUZOWM.css","/assets/client-f3ec5afb590a.js","/assets/chunks/chunk-H2OIG4A3.js","/assets/chunks/chunk-XQCKKP57.js","/assets/chunks/chunk-NM6J3ND7.js","/assets/chunks/chunk-SC73H2H5.js","/assets/chunks/tools-f8d1ee4fa518.js","/favicon.svg"],"css":"/assets/client-BQRUZOWM.css","js":"/assets/client-f3ec5afb590a.js"};
 const prefix='tn-static-v1-';
 const key=prefix+app.build;
 self.addEventListener('install',e=>e.waitUntil((async()=>{
